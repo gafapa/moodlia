@@ -134,6 +134,8 @@ MoodlIA Analyzer replaced the discontinued Analyzer Web on 26 November: the app 
 
 MoodlIA Corrector 0.2.12 and its privacy policy were published on 2 December. All 179 public files and ten HTTPS routes matched the validated export. See [publication evidence](docs/corrector-0.2.12-publication-2026-12-02.md).
 
+MoodlIA Corrector 0.2.13 and its privacy policy were published on 3 December. All 179 public files and ten HTTPS routes matched the validated export. See [publication evidence](docs/corrector-0.2.13-publication-2026-12-03.md).
+
 ## Security and privacy
 
 The static site does not store Moodle credentials or course data. Preserve existing general and extension privacy-policy URLs in every redesign and export.
@@ -142,7 +144,7 @@ The static site does not store Moodle credentials or course data. Preserve exist
 
 All site generations preserve the self-contained English policies at `/privacy/corrector.html` and `/privacy/rubrics.html`, linked from the existing `/privacy` and `/es/privacy` pages. The route contract is `config/extension-privacy.json`; documents live in `public/privacy/`. The exporter fails before replacing its output if a required source document is missing or invalid, and copies policy bytes unchanged into the final site. Sitemap and rendered tests protect these routes. DESIGN.md and AGENTS.md make preservation mandatory for future redesigns.
 
-The Corrector document was imported from its 0.1.65 submission materials and last updated from the 0.2.12 materials (see `docs/corrector-0.2.12-publication-2026-12-02.md`). The Rubrics document preserves the English policy text in the Rubrics project's existing multilingual website, including its conditional wording about AI features; this does not advertise AI functionality in the current Rubrics release. Policy content is now versioned within this repository and does not depend on sibling repositories during builds. Changes to extension behavior require corresponding policy updates without changing these public URLs. The policies were published with the website on 20 October 2026; see `docs/publication-2026-10-20.md`. A later repository push is separate from deploying a changed export.
+The Corrector document was imported from its 0.1.65 submission materials and last updated from the 0.2.13 materials (see `docs/corrector-0.2.13-publication-2026-12-03.md`). The Rubrics document preserves the English policy text in the Rubrics project's existing multilingual website, including its conditional wording about AI features; this does not advertise AI functionality in the current Rubrics release. Policy content is now versioned within this repository and does not depend on sibling repositories during builds. Changes to extension behavior require corresponding policy updates without changing these public URLs. The policies were published with the website on 20 October 2026; see `docs/publication-2026-10-20.md`. A later repository push is separate from deploying a changed export.
 
 ## Documentation
 
