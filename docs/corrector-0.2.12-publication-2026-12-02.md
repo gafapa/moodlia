@@ -18,3 +18,20 @@ critical advisory for `cross-spawn` 7.0.0-7.0.6 (GHSA-ghv9-86vm-4v8m, command
 injection on Windows) was published after the last green run. `npm audit fix`
 updated the lockfile without breaking changes (`cross-spawn` 7.1.2, a development
 dependency through ESLint); `npm run check` still passed all 17 tests.
+
+## Deployment
+
+The export was built from `main` at the merge of the pull request (48fba02),
+with no local changes. Compared with the canonical copy, the Corrector pages and
+their RSC payloads changed as expected; every other page changed only in the
+inline font CSS that the build downloads from Google Fonts (one Unicode range),
+and two new font folders were added. No file was removed. The canonical copy in
+the management workspace was replaced with the export, and the static-sites
+content workflow created
+`/opt/docker/backups/static-sites/moodlia.com-20261202T011042Z.tar.gz` and
+reported `container_recreated=false`.
+
+`node tools/verify-publication.mjs https://moodlia.com/` verified all 179 public
+files byte for byte and ten clean HTTPS routes. The HTTP redirect probe timed
+out, as in earlier publications. The live policy's SHA-256 is
+`d68d51988e7ae35a0f98935a53ccd9248282e8b5479d628270107681a39d564d`.
