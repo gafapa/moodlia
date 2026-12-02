@@ -28,7 +28,7 @@ Use Node.js 22.13 or later and npm 10 or later. Run `npm ci` and `npm run dev` f
 - Give every app real installation steps: store and registry links, Moodle
   menu paths, and exact commands.
 - Distinguish store installations, manually installed releases, previews and
-  source-only tools. Corrector links to its published 0.2.12 GitHub archive;
+  source-only tools. Corrector links to its published 0.2.13 GitHub archive;
   store submission materials do not imply store approval. Studio is a concept.
 - Host MoodlIA Backup Converter at `/tools/backup-converter/`.
 
@@ -107,7 +107,7 @@ service. Run `npm run build` first.
 
 ### Repository preparation review — 20 october 2026
 
-The current source includes the cinematic homepage and task-oriented guide redesign, English/Spanish product content, local imagery and credits, publication verification tooling, and permanent Corrector/Rubrics policies. Design and deployment evidence remains in `.impeccable/`, `.taste-skill/`, and `docs/`; it is not a promise of unmeasured cross-platform behavior. The 2 December product update targets the published Corrector 0.2.12 ZIP; store submission materials remain separate from store approval.
+The current source includes the cinematic homepage and task-oriented guide redesign, English/Spanish product content, local imagery and credits, publication verification tooling, and permanent Corrector/Rubrics policies. Design and deployment evidence remains in `.impeccable/`, `.taste-skill/`, and `docs/`; it is not a promise of unmeasured cross-platform behavior. The 3 December product update targets the published Corrector 0.2.13 ZIP; store submission materials remain separate from store approval.
 
 The dependency findings in dated deployment records are historical. The 24 October
 2026 review updated Next.js and its ESLint configuration to 16.4.3, Vite to 8.3.5,
