@@ -1,5 +1,5 @@
 {
-  "verifiedAt": "2026-12-02T23:35:58.609Z",
+  "verifiedAt": "2026-12-03T00:08:02.650Z",
   "base": "https://moodlia.com/",
   "files": [
     {
@@ -8,7 +8,7 @@
     },
     {
       "path": "apps.rsc",
-      "sha256": "954ad027e53ff798d91cda69584533053fc3c63a553ae4b17e9a88d2dd86b351"
+      "sha256": "82934ddaee205a37994b28ee6c9b12098d625a4c772e4981782df0f0a087059a"
     },
     {
       "path": "apps/analyzer-web/index.html",
@@ -40,11 +40,11 @@
     },
     {
       "path": "apps/corrector.rsc",
-      "sha256": "6b9f7765276f4c39cc104217f1211a4b5c18324f6556c5759e27fa6d473159fd"
+      "sha256": "3998bbd38102bf7f67f06f272b72b3fd7cfe18e09926a706a3fcd648e124e822"
     },
     {
       "path": "apps/corrector/index.html",
-      "sha256": "3e2bafd7c57884e682f67f30de7c15a05f5cd4012eb597f16a1675992441f7c9"
+      "sha256": "f65b01e0dcb98bd48ef6b658fcd76461beccb65d0c6943315c047c1ecd185510"
     },
     {
       "path": "apps/edx-converter.rsc",
@@ -56,7 +56,7 @@
     },
     {
       "path": "apps/index.html",
-      "sha256": "e68adf253003076855e2ac59a17108784fef2f5b7f1528dacf9875573ba94cad"
+      "sha256": "6c5744071122728a33de269e5c4fd03902a847d0f882b1139d30a51a3a55728d"
     },
     {
       "path": "apps/moodle-core-cli.rsc",
@@ -84,11 +84,11 @@
     },
     {
       "path": "apps/rubrics.rsc",
-      "sha256": "2ce1a6548e74f2eb19bbcd23139b4f9f01af438a03c61fad4412ebc9cf5f1bb9"
+      "sha256": "38d31bc86de2e7532f5ad2493bc10490d4c99139caf65a7a662e9f2f32e5acc1"
     },
     {
       "path": "apps/rubrics/index.html",
-      "sha256": "21ca33618a2d5cfc4450bb39f213f32e4e3e9ec388edb713b85509b3f8f053f8"
+      "sha256": "366a6b8c1d302d55902704f29a7e642ea6e3f20cb9e8d4d551fa8741f6265757"
     },
     {
       "path": "apps/skills.rsc",
@@ -224,7 +224,7 @@
     },
     {
       "path": "es/apps.rsc",
-      "sha256": "57af7a655ab08af8d19eb335dba96445d1c2d713fc9f22aaea4fa5f01e9f2232"
+      "sha256": "cd28ae62b3012682c9f4846bd8bb50634c179da7beb4e62ec64aad13578c6b88"
     },
     {
       "path": "es/apps/analyzer-web/index.html",
@@ -256,11 +256,11 @@
     },
     {
       "path": "es/apps/corrector.rsc",
-      "sha256": "b92e794efeca7e4d1d4522b41996968ac62b7e1728f381460d4752a048b15b7e"
+      "sha256": "6d4e1973f150e4b87b228998b37eeee6f46160a37579b03b2a679451f53d670e"
     },
     {
       "path": "es/apps/corrector/index.html",
-      "sha256": "c7beacf908aa064c803d3230eccc8e83989e3ae22ef90946b05a2fd8b7d79c2d"
+      "sha256": "24ff9b2496fb0386f64ca85c60f4b25f9ff7992863cea56d7788ba3e2461a1c3"
     },
     {
       "path": "es/apps/edx-converter.rsc",
@@ -272,7 +272,7 @@
     },
     {
       "path": "es/apps/index.html",
-      "sha256": "de936c3daf2d646fca317bebe8413bee73bf2cebdaab00530afdc6c10f7b3279"
+      "sha256": "1ae74148fbc272d43d6ad9858479d49adce5c2ff2f4aa94083987a00733db025"
     },
     {
       "path": "es/apps/moodle-core-cli.rsc",
@@ -300,11 +300,11 @@
     },
     {
       "path": "es/apps/rubrics.rsc",
-      "sha256": "7936d13a8a16c0ab7a1cf7cb105aa86ba62c7862b16696004d4b3b41d0a19702"
+      "sha256": "a383a6fe6bb88c49772cd7c45723e9c3d762cba42ffc8cd5709366fbae03f244"
     },
     {
       "path": "es/apps/rubrics/index.html",
-      "sha256": "0b4c78b15d1fb57a71fc32bc6521d531c33b36f91a38f644989d96dbe32b043f"
+      "sha256": "44a8ef671dab85a89bfae41322be12d27a90ad9ba26f0a33a31e7130b356f711"
     },
     {
       "path": "es/apps/skills.rsc",
@@ -364,11 +364,11 @@
     },
     {
       "path": "es/instalar.rsc",
-      "sha256": "c7cbb7040085c820418a20c848b0bdc05a75d9298a7ded3d6789dd6fc5fe1026"
+      "sha256": "53b760035af535bab935a69454ca2a135df36b33920ded49668d3f1198109f22"
     },
     {
       "path": "es/instalar/index.html",
-      "sha256": "e04a45b472332ab95cc729476289f60f0d0b82d26e78d275aa43de6eecce69d8"
+      "sha256": "434d88bf45a4f7ee73ac79577308cfebc27878db8da808054347a92e3c6a7454"
     },
     {
       "path": "es/privacy.rsc",
@@ -560,11 +560,11 @@
     },
     {
       "path": "install.rsc",
-      "sha256": "a66e0d63a7a9d3357d24e1ed34b4986d3d9db34b932692ebf18bfde678e18590"
+      "sha256": "70c9a9cacce91a0e31477ba06679baf08179ba90b6af9049c0c18795c905f2c6"
     },
     {
       "path": "install/index.html",
-      "sha256": "3d9b1673167f39b7d848a3bdc741a0b66618bd2a60432382cfa8d3134214b9e3"
+      "sha256": "a45f3c55c5f79c5b9580767628dd30dc3b187a3286c7d8935070be47e22a7e79"
     },
     {
       "path": "legal-notice.rsc",
@@ -584,7 +584,7 @@
     },
     {
       "path": "privacy/corrector.html",
-      "sha256": "55ffa7146af4176d061c343af76aa7e63b6107fefd58e1be5430d40b9d896d8d"
+      "sha256": "d7a1d1999258030abfc848b42c2c2145062ce9f366332de0b80abd65fed2458c"
     },
     {
       "path": "privacy/index.html",
