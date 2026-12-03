@@ -128,11 +128,11 @@ export const apps: MoodliaApp[] = [
     name: "MoodlIA Corrector",
     place: "browser",
     status: "manual",
-    version: "0.2.13",
+    version: "0.2.14",
     summary: t("Review AI-assisted grading suggestions inside Moodle, then decide what goes into the grading form.", "Revisa propuestas de corrección de IA dentro de Moodle y decide qué aplicar al formulario de calificación."),
     description: t(
-      "A Chrome extension for Moodle assignment grading pages. Version 0.2.13 reads supported submissions and task references, lets the teacher choose which files are sent, applies teacher criteria by scope (course criteria to the whole course, task criteria to all its students, student criteria to that student in every task), and requests a suggestion from your chosen AI provider, showing the progress and speed of each AI call. With Ollama, it sizes the evidence sent per call to the model context. The panel adapts to wide, medium and narrow screens. Review the suggestion before applying it to Moodle's grading fields. It never automatically submits the grading form.",
-      "Una extensión de Chrome para las páginas de calificación de tareas de Moodle. La versión 0.2.13 lee entregas y referencias compatibles, permite al docente elegir qué archivos se envían, aplica los criterios docentes por ámbito (los del curso a todo el curso, los de la tarea a todo su alumnado y los del alumno a ese alumno en todas las tareas) y solicita una propuesta al proveedor de IA elegido, mostrando el progreso y la velocidad de cada llamada a la IA. Con Ollama, ajusta las evidencias enviadas en cada llamada al contexto del modelo. El panel se adapta a pantallas anchas, medianas y estrechas. Revisa la propuesta antes de aplicarla a los campos de calificación de Moodle. Nunca envía automáticamente el formulario."
+      "A Chrome extension for Moodle assignment grading pages. Version 0.2.14 reads supported submissions and task references, lets the teacher choose which files are sent, applies teacher criteria by scope (course criteria to the whole course, task criteria to all its students, student criteria to that student in every task), and requests a suggestion from your chosen AI provider, showing the progress and speed of each AI call. With Ollama, it sizes the evidence sent per call to the model context. The panel adapts to wide, medium and narrow screens. Review the suggestion before applying it to Moodle's grading fields. It never automatically submits the grading form.",
+      "Una extensión de Chrome para las páginas de calificación de tareas de Moodle. La versión 0.2.14 lee entregas y referencias compatibles, permite al docente elegir qué archivos se envían, aplica los criterios docentes por ámbito (los del curso a todo el curso, los de la tarea a todo su alumnado y los del alumno a ese alumno en todas las tareas) y solicita una propuesta al proveedor de IA elegido, mostrando el progreso y la velocidad de cada llamada a la IA. Con Ollama, ajusta las evidencias enviadas en cada llamada al contexto del modelo. El panel se adapta a pantallas anchas, medianas y estrechas. Revisa la propuesta antes de aplicarla a los campos de calificación de Moodle. Nunca envía automáticamente el formulario."
     ),
     does: [
       t("Prepare suggestions for rubrics, marking guides or simple direct grading, with the detected mode shown in the panel.", "Prepara propuestas para rúbricas, guías de evaluación o calificación directa simple, con el modo detectado visible en el panel."),
@@ -144,11 +144,11 @@ export const apps: MoodliaApp[] = [
       t("A suitable model in Ollama, LM Studio, Jan, GPT4All, llama.cpp, LocalAI, vLLM or an approved OpenAI-compatible API.", "Un modelo adecuado en Ollama, LM Studio, Jan, GPT4All, llama.cpp, LocalAI, vLLM o una API compatible con OpenAI autorizada."),
       t("A vision-capable provider/model for scanned pages or images.", "Un proveedor y modelo con visión para páginas escaneadas o imágenes."),
     ],
-    get: { label: t("Download the public extension ZIP", "Descargar el ZIP público de la extensión"), href: "https://github.com/gafapa/moodlia-corrector/releases/tag/v0.2.13" },
+    get: { label: t("Download the public extension ZIP", "Descargar el ZIP público de la extensión"), href: "https://github.com/gafapa/moodlia-corrector/releases/tag/v0.2.14" },
     install: [{
       title: t("Install the public extension manually", "Instala manualmente la extensión pública"),
       steps: [
-        { text: t("Download `moodlia-corrector-0.2.13.zip` from the release assets and extract it into a permanent folder. Do not use the generic source-code ZIP.", "Descarga `moodlia-corrector-0.2.13.zip` de los archivos de la versión y extráelo en una carpeta permanente. No uses el ZIP genérico del código fuente.") },
+        { text: t("Download `moodlia-corrector-0.2.14.zip` from the release assets and extract it into a permanent folder. Do not use the generic source-code ZIP.", "Descarga `moodlia-corrector-0.2.14.zip` de los archivos de la versión y extráelo en una carpeta permanente. No uses el ZIP genérico del código fuente.") },
         { text: t("Open `chrome://extensions`, enable Developer mode, and choose Load unpacked. Select the extracted folder containing `manifest.json`.", "Abre `chrome://extensions`, activa el modo de desarrollador y elige «Cargar descomprimida». Selecciona la carpeta extraída que contiene `manifest.json`.") },
         { text: t("Open a Moodle assignment grader and click the extension icon. In the correction sidebar, open AI configuration and select the provider and model. Advanced settings include the address, port and other connection options.", "Abre la página de calificación de una tarea de Moodle y pulsa el icono de la extensión. En el panel lateral, abre Configuración de IA y elige el proveedor y el modelo. El modo avanzado incluye dirección, puerto y otras opciones de conexión.") },
         { text: t("Use Test connection with fictional data before reading student submissions. Try the workflow in a test assignment first.", "Usa «Test connection» con datos ficticios antes de leer entregas del alumnado. Prueba primero el flujo en una tarea de prueba.") },
@@ -165,7 +165,7 @@ export const apps: MoodliaApp[] = [
       t("Task references and student submissions are listed separately. Each file has a check box; checked supported files are read when requesting correction, and unsupported or omitted files show the reason. Verify which evidence was actually read.", "Las referencias de la tarea y las entregas del alumnado aparecen por separado. Cada archivo tiene una casilla; los compatibles marcados se leen al solicitar la corrección y los no admitidos u omitidos muestran el motivo. Comprueba qué evidencias se han leído realmente."),
       t("AI output can be wrong. The teacher remains responsible for reviewing the proposed marks and feedback.", "La IA puede equivocarse. El docente sigue siendo responsable de revisar las notas y los comentarios propuestos."),
     ],
-    docs: [{ label: t("Documentation for the public version", "Documentación de la versión pública"), href: "https://github.com/gafapa/moodlia-corrector/blob/v0.2.13/README.md" }],
+    docs: [{ label: t("Documentation for the public version", "Documentación de la versión pública"), href: "https://github.com/gafapa/moodlia-corrector/blob/v0.2.14/README.md" }],
     source: "https://github.com/gafapa/moodlia-corrector",
     license: "GPL-3.0-or-later",
   },
